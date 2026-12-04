@@ -62,14 +62,12 @@ secretsManager = SecretsManagerV2(
 To learn more about IAM authenticators and how to use them in your Python application, see the [IBM Python SDK Core documentation](https://github.com/IBM/python-sdk-core/blob/master/Authentication.md).
 
 ## Using the SDK
-
 ### Basic usage
 
 - Use the `set_service_url` method to set the endpoint URL that is specific to your Secrets Manager service instance. To
   find your endpoint URL; you can copy it from the **Endpoints** page in the Secrets Manager UI.
 
 #### Examples
-
 Construct a service client and use it to create and retrieve a secret from your Secrets Manager instance.
 
 Here's an example `secrets_manager.py` file:
