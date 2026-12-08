@@ -60,7 +60,7 @@ skip-string-normalization = true
 
 [tool.bumpversion]
 current_version = "2.2.0"
-commit = true
+commit = false
 message = "Update version {current_version} -> {new_version}"
 
 [[tool.bumpversion.files]]
