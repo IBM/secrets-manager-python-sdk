@@ -1,6 +1,6 @@
 [project]
 name = "ibm-secrets-manager-sdk"
-version = "2.2.0"
+version = "2.2.1"
 authors = [
     { name="IBM" }
 ]
@@ -59,7 +59,7 @@ line-length = 120
 skip-string-normalization = true
 
 [tool.bumpversion]
-current_version = "2.2.0"
+current_version = "2.2.1"
 commit = false
 message = "Update version {current_version} -> {new_version}"
 
